@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { CULTURE_ENTRIES } from "@/data/cultures";
 import { REGIONS_15 } from "@/data/regions";
+import { EVIDENCE_LABELS, SEJARAH_CHAPTERS } from "@/data/sejarah";
 import * as S from "@/data/sources";
 import World3D, { type Poi } from "@/features/world3d/World3D";
 
@@ -32,5 +33,20 @@ export default function Page() {
     ],
     sources: [],
   }));
-  return <World3D pois={[...artifacts, ...portals]} />;
+  const sites = SEJARAH_CHAPTERS.flatMap((c) => c.sites);
+  const chapters: Poi[] = SEJARAH_CHAPTERS.map((c, i) => {
+    const answer = c.sites[0];
+    const others = [...new Set(sites.filter((s) => !c.sites.includes(s)))];
+    const options = [others[i % others.length], others[(i + 4) % others.length]];
+    options.splice(i % 3, 0, answer);
+    return {
+      id: `bab-${i}`, kind: "sejarah", name: `Bab ${i + 1}: ${c.short}`, text: c.title,
+      note: `${c.range} · Tugu di dunia 3D adalah visualisasi interpretatif`, image: c.image,
+      body: c.body.map((b) => ({ label: EVIDENCE_LABELS[b.kind], text: b.text })),
+      quiz: { options, answer },
+      links: [{ label: "Buka halaman Sejarah", href: "/sejarah" }],
+      sources: all.filter((s) => c.sourceIds.includes(s?.id)).map((s) => ({ label: s.title, href: s.url })),
+    };
+  });
+  return <World3D pois={[...chapters, ...artifacts, ...portals]} />;
 }
