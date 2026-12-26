@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#EDE3CC"/>
+  <circle cx="400" cy="300" r="210" fill="#5A161D" opacity="0.14"/>
+  <!-- Gelanggang Pencak Silat & Kuda-kuda Tradisional -->
+  <ellipse cx="400" cy="465" rx="260" ry="38" fill="#D4AF37" opacity="0.35"/>
+  <!-- Siluet Pesilat 1 -->
+  <circle cx="290" cy="200" r="32" fill="#2B0C10"/>
+  <path d="M290 235 L255 340 L195 455 M290 250 L365 275 L415 245 M275 340 L345 435" stroke="#2B0C10" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Siluet Pesilat 2 -->
+  <circle cx="515" cy="195" r="32" fill="#8E2A2F"/>
+  <path d="M515 230 L545 340 L615 455 M515 245 L440 280 L395 310 M530 340 L460 440" stroke="#8E2A2F" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Selendang Tapis -->
+  <path d="M265 285 L325 320" stroke="#D4AF37" stroke-width="10" stroke-linecap="round"/>
+  <path d="M485 285 L540 320" stroke="#D4AF37" stroke-width="10" stroke-linecap="round"/>
+</svg>

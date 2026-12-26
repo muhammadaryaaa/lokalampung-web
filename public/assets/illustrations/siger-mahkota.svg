@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#2B0C10"/>
+  <circle cx="400" cy="300" r="230" fill="#5A161D" opacity="0.55"/>
+  <!-- Bantal Bludru Merah Marun -->
+  <path d="M165 440 Q400 395 635 440 L655 495 Q400 525 145 495 Z" fill="#7D1F28" stroke="#D4AF37" stroke-width="4"/>
+  <!-- Mahkota Siger 9 Lekuk -->
+  <path d="M195 395 L215 280 L255 340 L285 235 L325 320 L355 200 L400 150 L445 200 L475 320 L515 235 L545 340 L585 280 L605 395 Q400 425 195 395 Z" fill="#D4AF37" stroke="#2B0C10" stroke-width="4"/>
+  <!-- Ornamen Filigree & Puncak -->
+  <circle cx="400" cy="145" r="14" fill="#E8CF7A" stroke="#2B0C10" stroke-width="3"/>
+  <circle cx="355" cy="195" r="10" fill="#E8CF7A"/>
+  <circle cx="445" cy="195" r="10" fill="#E8CF7A"/>
+  <circle cx="285" cy="230" r="9" fill="#E8CF7A"/>
+  <circle cx="515" cy="230" r="9" fill="#E8CF7A"/>
+  <path d="M235 375 Q400 395 565 375" stroke="#8E2A2F" stroke-width="5" stroke-linecap="round"/>
+</svg>

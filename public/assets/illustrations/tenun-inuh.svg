@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F7F4EC"/>
+  <rect x="24" y="24" width="752" height="552" rx="10" fill="#EDE3CC" stroke="#5A161D" stroke-width="2"/>
+  <g transform="translate(150,70)">
+    <rect x="0" y="0" width="500" height="460" rx="6" fill="#2B0C10" stroke="#D4AF37" stroke-width="3"/>
+    <!-- Band atas & bawah ikat maritime -->
+    <rect x="20" y="28" width="460" height="58" fill="#1F5F7A"/>
+    <rect x="20" y="374" width="460" height="58" fill="#1F5F7A"/>
+    <path d="M20 57 Q70 37 120 57 T220 57 T320 57 T420 57 L480 57" stroke="#EDE3CC" stroke-width="4"/>
+    <path d="M20 403 Q70 383 120 403 T220 403 T320 403 T420 403 L480 403" stroke="#EDE3CC" stroke-width="4"/>
+    <!-- Motif perahu Jung & flora laut di tengah -->
+    <rect x="20" y="108" width="460" height="244" fill="#5A161D"/>
+    <path d="M115 245 Q250 295 385 245 L355 280 L145 280 Z" fill="#D4AF37"/>
+    <path d="M250 140 L250 245 M250 150 L325 210 L250 215 Z" fill="#EDE3CC" stroke="#D4AF37" stroke-width="2"/>
+    <path d="M140 165 L170 195 L140 225 L110 195 Z" stroke="#E8CF7A" stroke-width="3"/>
+    <path d="M360 165 L390 195 L360 225 L330 195 Z" stroke="#E8CF7A" stroke-width="3"/>
+  </g>
+</svg>

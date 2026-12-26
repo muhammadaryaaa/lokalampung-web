@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#EDE3CC"/>
+  <path d="M0 370 Q200 280 430 340 T800 310 L800 600 L0 600 Z" fill="#6D7A63"/>
+  <path d="M0 430 Q260 390 520 440 T800 410 L800 600 L0 600 Z" fill="#48563E"/>
+  <!-- Menhir Megalitik Batu Brak & Dolmen -->
+  <polygon points="180,440 198,215 245,205 268,440" fill="#52524E" stroke="#202521" stroke-width="3"/>
+  <polygon points="310,450 325,180 375,172 396,450" fill="#61615B" stroke="#202521" stroke-width="3"/>
+  <polygon points="445,455 462,250 505,245 522,455" fill="#4B4B47" stroke="#202521" stroke-width="3"/>
+  <!-- Dolmen -->
+  <rect x="555" y="340" width="145" height="28" rx="6" fill="#5C5C57" stroke="#202521" stroke-width="3"/>
+  <rect x="572" y="368" width="24" height="82" fill="#42423E"/>
+  <rect x="658" y="368" width="24" height="82" fill="#42423E"/>
+</svg>

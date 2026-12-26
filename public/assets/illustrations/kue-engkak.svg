@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F7F4EC"/>
+  <rect x="28" y="28" width="744" height="544" rx="12" fill="#EDE3CC" stroke="#D4AF37" stroke-width="3"/>
+  <!-- Nampan kuningan -->
+  <ellipse cx="400" cy="395" rx="260" ry="78" fill="#D4AF37" stroke="#5A161D" stroke-width="3"/>
+  <ellipse cx="400" cy="388" rx="226" ry="62" fill="#E8CF7A" stroke="#8E2A2F" stroke-width="2"/>
+  <!-- Kue Engkak Ketan berlapis -->
+  <polygon points="245,355 400,290 555,355 400,418" fill="#8E4E1E" stroke="#2B0C10" stroke-width="2.5"/>
+  <polygon points="245,355 400,418 400,315 245,255" fill="#B87333" stroke="#2B0C10" stroke-width="2.5"/>
+  <polygon points="555,355 400,418 400,315 555,255" fill="#7C3F18" stroke="#2B0C10" stroke-width="2.5"/>
+  <polygon points="245,255 400,192 555,255 400,315" fill="#5A280E" stroke="#2B0C10" stroke-width="2.5"/>
+  <!-- Garis lapisan engkak -->
+  <path d="M245 275 L400 335 L555 275 M245 295 L400 355 L555 295 M245 315 L400 375 L555 315 M245 335 L400 395 L555 335" stroke="#E8CF7A" stroke-width="3"/>
+</svg>

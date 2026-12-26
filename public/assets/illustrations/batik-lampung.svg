@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#2B0C10"/>
+  <!-- Pola Geometris Batik Lampung Motif Siger & Pucuk Rebung -->
+  <path d="M0 150 L800 150 M0 300 L800 300 M0 450 L800 450" stroke="#D4AF37" stroke-width="3" opacity="0.45"/>
+  <polygon points="100,150 200,50 300,150 200,250" fill="#5A161D" stroke="#D4AF37" stroke-width="4"/>
+  <polygon points="300,150 400,50 500,150 400,250" fill="#8E2A2F" stroke="#E8CF7A" stroke-width="4"/>
+  <polygon points="500,150 600,50 700,150 600,250" fill="#5A161D" stroke="#D4AF37" stroke-width="4"/>
+  <polygon points="100,450 200,350 300,450 200,550" fill="#5A161D" stroke="#D4AF37" stroke-width="4"/>
+  <polygon points="300,450 400,350 500,450 400,550" fill="#8E2A2F" stroke="#E8CF7A" stroke-width="4"/>
+  <polygon points="500,450 600,350 700,450 600,550" fill="#5A161D" stroke="#D4AF37" stroke-width="4"/>
+  <!-- Ornamen Siger Tengah -->
+  <path d="M270 335 L310 265 L350 315 L400 235 L450 315 L490 265 L530 335 Z" fill="#D4AF37" stroke="#2B0C10" stroke-width="3"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#E8DFCC"/>
+  <circle cx="400" cy="300" r="215" fill="#6D7A63" opacity="0.22"/>
+  <!-- Permainan Tradisional Bambu Bledugan & Patok Lele -->
+  <rect x="165" y="255" width="420" height="36" rx="8" transform="rotate(-12 165 255)" fill="#9E7E47" stroke="#4D371B" stroke-width="3"/>
+  <rect x="210" y="340" width="310" height="32" rx="8" transform="rotate(8 210 340)" fill="#B69457" stroke="#4D371B" stroke-width="3"/>
+  <!-- Potongan Kayu Patok Lele & Gasing -->
+  <rect x="520" y="390" width="120" height="26" rx="10" transform="rotate(-22 520 390)" fill="#8E2A2F" stroke="#2B0C10" stroke-width="3"/>
+  <circle cx="240" cy="435" r="32" fill="#D4AF37" stroke="#5A161D" stroke-width="4"/>
+  <circle cx="240" cy="435" r="10" fill="#5A161D"/>
+</svg>

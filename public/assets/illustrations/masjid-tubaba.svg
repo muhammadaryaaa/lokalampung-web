@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#EDE3CC"/>
+  <rect x="0" y="380" width="800" height="220" fill="#1F5F7A"/>
+  <!-- Bangunan Modern Masjid Baitus Shobur & Sesat Agung Tubaba -->
+  <polygon points="210,380 280,175 520,175 590,380" fill="#F7F4EC" stroke="#2B0C10" stroke-width="3"/>
+  <rect x="275" y="255" width="250" height="125" fill="#D9D4C7"/>
+  <!-- Kolom refleksi air -->
+  <rect x="295" y="275" width="18" height="105" fill="#2B0C10"/>
+  <rect x="355" y="275" width="18" height="105" fill="#2B0C10"/>
+  <rect x="425" y="275" width="18" height="105" fill="#2B0C10"/>
+  <rect x="485" y="275" width="18" height="105" fill="#2B0C10"/>
+  <path d="M210 398 H590 M240 420 H560 M280 442 H520" stroke="#F7F4EC" stroke-opacity="0.45" stroke-width="4"/>
+</svg>

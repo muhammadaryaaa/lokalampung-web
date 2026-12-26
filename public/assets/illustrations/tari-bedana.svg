@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#2B0C10"/>
+  <circle cx="400" cy="300" r="225" fill="#5A161D" opacity="0.5"/>
+  <!-- Rebana / Terbangan Pengiring Tari Bedana -->
+  <circle cx="295" cy="300" r="118" fill="#D4AF37" stroke="#E8CF7A" stroke-width="5"/>
+  <circle cx="295" cy="300" r="95" fill="#F7F4EC" stroke="#8E2A2F" stroke-width="3"/>
+  <!-- Kecrek Kuningan -->
+  <circle cx="205" cy="230" r="12" fill="#E8CF7A" stroke="#2B0C10" stroke-width="2"/>
+  <circle cx="385" cy="230" r="12" fill="#E8CF7A" stroke="#2B0C10" stroke-width="2"/>
+  <circle cx="205" cy="370" r="12" fill="#E8CF7A" stroke="#2B0C10" stroke-width="2"/>
+  <circle cx="385" cy="370" r="12" fill="#E8CF7A" stroke="#2B0C10" stroke-width="2"/>
+  <!-- Selendang & Peci Penari -->
+  <path d="M465 245 Q555 215 620 295 Q570 375 480 435" stroke="#D4AF37" stroke-width="20" stroke-linecap="round"/>
+  <path d="M475 275 Q545 255 595 315 Q550 385 485 425" stroke="#8E2A2F" stroke-width="10" stroke-linecap="round"/>
+</svg>

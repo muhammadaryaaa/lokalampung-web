@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F7F4EC"/>
+  <rect x="0" y="420" width="800" height="180" fill="#4A6043"/>
+  <!-- Punden Berundak Pugung Raharjo -->
+  <rect x="140" y="370" width="520" height="58" rx="4" fill="#6D7268" stroke="#202521" stroke-width="3"/>
+  <rect x="200" y="314" width="400" height="56" rx="4" fill="#7D8277" stroke="#202521" stroke-width="3"/>
+  <rect x="260" y="258" width="280" height="56" rx="4" fill="#8C9186" stroke="#202521" stroke-width="3"/>
+  <rect x="320" y="206" width="160" height="52" rx="4" fill="#9BA095" stroke="#202521" stroke-width="3"/>
+  <!-- Tangga tengah & batu puncak -->
+  <rect x="372" y="206" width="56" height="222" fill="#B5B9AE" stroke="#202521" stroke-width="2"/>
+  <polygon points="385,206 400,152 415,206" fill="#5C6158" stroke="#202521" stroke-width="2.5"/>
+</svg>

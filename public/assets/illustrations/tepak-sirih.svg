@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#EDE3CC"/>
+  <ellipse cx="400" cy="440" rx="235" ry="42" fill="#2B0C10" opacity="0.16"/>
+  <!-- Talam / Pahakh Kuningan Lampung -->
+  <path d="M180 355 L620 355 L565 415 L235 415 Z" fill="#D4AF37" stroke="#5A161D" stroke-width="4"/>
+  <rect x="330" y="415" width="140" height="32" rx="6" fill="#B89026" stroke="#5A161D" stroke-width="3"/>
+  <!-- Tepak Sirih & Cupu Adat -->
+  <rect x="275" y="245" width="250" height="110" rx="14" fill="#8E2A2F" stroke="#D4AF37" stroke-width="4"/>
+  <path d="M265 245 L400 185 L535 245 Z" fill="#D4AF37" stroke="#5A161D" stroke-width="3"/>
+  <!-- Daun Sirih -->
+  <path d="M205 330 Q185 275 230 250 Q255 295 235 335 Z" fill="#3B6E44" stroke="#224529" stroke-width="3"/>
+  <path d="M595 330 Q615 275 570 250 Q545 295 565 335 Z" fill="#3B6E44" stroke="#224529" stroke-width="3"/>
+</svg>

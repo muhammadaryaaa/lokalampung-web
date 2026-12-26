@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#2B0C10"/>
+  <circle cx="400" cy="300" r="220" fill="#5A161D" stroke="#D4AF37" stroke-width="5"/>
+  <circle cx="400" cy="300" r="185" stroke="#E8CF7A" stroke-width="2" stroke-dasharray="10 8"/>
+  <!-- Siluet Tokoh Pahlawan & Destar Adat -->
+  <path d="M335 235 Q400 175 465 235 L480 265 L320 265 Z" fill="#D4AF37"/>
+  <circle cx="400" cy="275" r="52" fill="#E8CF7A"/>
+  <path d="M275 470 Q305 350 400 345 Q495 350 525 470 Z" fill="#8E2A2F" stroke="#D4AF37" stroke-width="4"/>
+  <!-- Bintang Kehormatan -->
+  <polygon points="400,120 412,148 442,150 419,170 426,200 400,184 374,200 381,170 358,150 388,148" fill="#E8CF7A"/>
+</svg>

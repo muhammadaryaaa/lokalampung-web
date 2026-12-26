@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#EDE3CC"/>
+  <rect x="64" y="64" width="672" height="472" rx="20" fill="#F7F4EC" stroke="#D4AF37" stroke-width="4"/>
+  <!-- Arsip Sejarah Provinsi Lampung 1964: Peta Garis & Tugu Peringatan -->
+  <path d="M250 185 Q380 140 500 195 Q570 275 510 385 Q420 450 315 410 Q220 340 250 185 Z" fill="#E3D4B4" stroke="#8E2A2F" stroke-width="4"/>
+  <!-- Pin & Tugu -->
+  <polygon points="382,360 400,195 418,360" fill="#5A161D" stroke="#D4AF37" stroke-width="3"/>
+  <rect x="355" y="360" width="90" height="28" rx="4" fill="#2B0C10"/>
+  <circle cx="400" cy="180" r="14" fill="#D4AF37" stroke="#5A161D" stroke-width="3"/>
+</svg>

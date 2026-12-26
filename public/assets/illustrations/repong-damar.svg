@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#EDE3CC"/>
+  <path d="M0 410 Q220 350 450 400 T800 375 L800 600 L0 600 Z" fill="#3B5239"/>
+  <!-- Pohon Damar & Kanopi Hutan Repong Krui -->
+  <g fill="#2C3E2A">
+    <rect x="200" y="185" width="26" height="255" fill="#4A3222"/>
+    <circle cx="213" cy="175" r="88"/>
+    <rect x="405" y="135" width="32" height="305" fill="#4A3222"/>
+    <circle cx="421" cy="135" r="108"/>
+    <rect x="600" y="210" width="24" height="230" fill="#4A3222"/>
+    <circle cx="612" cy="195" r="78"/>
+  </g>
+</svg>

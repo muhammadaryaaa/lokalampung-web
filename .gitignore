@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.env
+.env*.local
+!.env.example
+.chrome-qa-tmp/
+data/contributions.json
+npm-debug.log*
+.vercel
+.env*

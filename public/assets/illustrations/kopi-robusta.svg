@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#2B0C10"/>
+  <circle cx="400" cy="295" r="220" fill="#5A161D" opacity="0.45"/>
+  <!-- Piring & Cangkir Kopi Robusta Lampung -->
+  <ellipse cx="400" cy="405" rx="170" ry="38" fill="#EDE3CC" stroke="#D4AF37" stroke-width="3"/>
+  <path d="M295 255 L505 255 L478 388 C474 405 326 405 322 388 Z" fill="#F7F4EC" stroke="#D4AF37" stroke-width="3"/>
+  <path d="M500 282 C545 282 545 348 490 352" stroke="#F7F4EC" stroke-width="14" stroke-linecap="round"/>
+  <ellipse cx="400" cy="255" rx="105" ry="26" fill="#3B1A12"/>
+  <!-- Uap kopi & biji kopi -->
+  <path d="M365 205 Q350 175 370 145 M410 198 Q425 168 405 138 M450 208 Q435 178 455 148" stroke="#E8CF7A" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <ellipse cx="220" cy="445" rx="22" ry="15" transform="rotate(-20 220 445)" fill="#5C2D16" stroke="#D4AF37" stroke-width="2"/>
+  <ellipse cx="585" cy="445" rx="22" ry="15" transform="rotate(18 585 445)" fill="#5C2D16" stroke="#D4AF37" stroke-width="2"/>
+</svg>

@@ -1,0 +1,347 @@
+{
+  "anak_huruf": [
+    {
+      "contoh_baca": "ki",
+      "fungsi": "Tanda di atas huruf dasar; mengubah vokal menjadi i",
+      "kunci_font": "i",
+      "nama": "Ulan i",
+      "ubin": "anak-huruf/anak-ulan-i.png",
+      "ubin_webp": "anak-huruf/anak-ulan-i.webp",
+      "urutan_tombol_pada_ka": "ki"
+    },
+    {
+      "contoh_baca": "ku",
+      "fungsi": "Tanda di bawah huruf dasar; mengubah vokal menjadi u",
+      "kunci_font": "u",
+      "nama": "Bitan u",
+      "ubin": "anak-huruf/anak-bitan-u.png",
+      "ubin_webp": "anak-huruf/anak-bitan-u.webp",
+      "urutan_tombol_pada_ka": "ku"
+    },
+    {
+      "contoh_baca": "ke",
+      "fungsi": "Mengubah vokal menjadi e",
+      "kunci_font": "e",
+      "nama": "Bicek e",
+      "ubin": "anak-huruf/anak-bicek.png",
+      "ubin_webp": "anak-huruf/anak-bicek.webp",
+      "urutan_tombol_pada_ka": "ke"
+    },
+    {
+      "contoh_baca": "ké",
+      "fungsi": "Tanda di atas huruf dasar; mengubah vokal menjadi é/pepet",
+      "kunci_font": "E",
+      "nama": "Ulan é (pepet)",
+      "ubin": "anak-huruf/anak-ulan-e.png",
+      "ubin_webp": "anak-huruf/anak-ulan-e.webp",
+      "urutan_tombol_pada_ka": "kE"
+    },
+    {
+      "contoh_baca": "ko",
+      "fungsi": "Tanda di bawah huruf dasar; mengubah vokal menjadi o",
+      "kunci_font": "o",
+      "nama": "Bitan o",
+      "ubin": "anak-huruf/anak-bitan-o.png",
+      "ubin_webp": "anak-huruf/anak-bitan-o.webp",
+      "urutan_tombol_pada_ka": "ko"
+    },
+    {
+      "contoh_baca": "kai",
+      "fungsi": "Diftong ai",
+      "kunci_font": "I",
+      "nama": "Tekelungai",
+      "ubin": "anak-huruf/anak-tekelungai.png",
+      "ubin_webp": "anak-huruf/anak-tekelungai.webp",
+      "urutan_tombol_pada_ka": "kI"
+    },
+    {
+      "contoh_baca": "kau",
+      "fungsi": "Diftong au",
+      "kunci_font": "U",
+      "nama": "Tekelungau",
+      "ubin": "anak-huruf/anak-tekelungau.png",
+      "ubin_webp": "anak-huruf/anak-tekelungau.webp",
+      "urutan_tombol_pada_ka": "kU"
+    },
+    {
+      "contoh_baca": "kar",
+      "fungsi": "Penutup suku kata -r",
+      "kunci_font": "R",
+      "nama": "Rejunjung",
+      "ubin": "anak-huruf/anak-rejunjung.png",
+      "ubin_webp": "anak-huruf/anak-rejunjung.webp",
+      "urutan_tombol_pada_ka": "kR"
+    },
+    {
+      "contoh_baca": "kang",
+      "fungsi": "Penutup suku kata -ng",
+      "kunci_font": "X",
+      "nama": "Tekelubang",
+      "ubin": "anak-huruf/anak-tekelubang.png",
+      "ubin_webp": "anak-huruf/anak-tekelubang.webp",
+      "urutan_tombol_pada_ka": "kX"
+    },
+    {
+      "contoh_baca": "kan",
+      "fungsi": "Penutup suku kata -n",
+      "kunci_font": "N",
+      "nama": "Datasan",
+      "ubin": "anak-huruf/anak-datasan.png",
+      "ubin_webp": "anak-huruf/anak-datasan.webp",
+      "urutan_tombol_pada_ka": "kN"
+    },
+    {
+      "contoh_baca": "kah",
+      "fungsi": "Penutup suku kata -h",
+      "kunci_font": "A",
+      "nama": "Keleniah",
+      "ubin": "anak-huruf/anak-keleniah.png",
+      "ubin_webp": "anak-huruf/anak-keleniah.webp",
+      "urutan_tombol_pada_ka": "kA"
+    },
+    {
+      "contoh_baca": "k (tanpa vokal)",
+      "fungsi": "Mematikan vokal huruf dasar (pemati)",
+      "kunci_font": "x",
+      "nama": "Nengen (pemati)",
+      "ubin": "anak-huruf/anak-nengen.png",
+      "ubin_webp": "anak-huruf/anak-nengen.webp",
+      "urutan_tombol_pada_ka": "kx"
+    }
+  ],
+  "catatan_unicode": "Aksara Lampung belum terdaftar di Unicode. Usulan L2/16-073 (2016), L2/22-044 (2022), dan L2/25-247 (2025) belum diterima. Font sumber memetakan glif ke tombol Latin (bukan ke titik kode usulan U+15B00–U+15B1F), karena itu kolom kunci_font wajib dipakai bila me-render ulang dari font.",
+  "induk": [
+    {
+      "kunci_font": "k",
+      "status": "terverifikasi",
+      "transliterasi": "ka",
+      "ubin_font": "induk/font/font-ka.png",
+      "ubin_font_webp": "induk/font/font-ka.webp",
+      "ubin_foto": "induk/foto/ka.jpg",
+      "ubin_foto_webp": "induk/foto/ka.webp",
+      "urutan": 1
+    },
+    {
+      "kunci_font": "g",
+      "status": "terverifikasi",
+      "transliterasi": "ga",
+      "ubin_font": "induk/font/font-ga.png",
+      "ubin_font_webp": "induk/font/font-ga.webp",
+      "ubin_foto": "induk/foto/ga.jpg",
+      "ubin_foto_webp": "induk/foto/ga.webp",
+      "urutan": 2
+    },
+    {
+      "kunci_font": "G",
+      "status": "terverifikasi",
+      "transliterasi": "nga",
+      "ubin_font": "induk/font/font-nga.png",
+      "ubin_font_webp": "induk/font/font-nga.webp",
+      "ubin_foto": "induk/foto/nga.jpg",
+      "ubin_foto_webp": "induk/foto/nga.webp",
+      "urutan": 3
+    },
+    {
+      "kunci_font": "p",
+      "status": "terverifikasi",
+      "transliterasi": "pa",
+      "ubin_font": "induk/font/font-pa.png",
+      "ubin_font_webp": "induk/font/font-pa.webp",
+      "ubin_foto": "induk/foto/pa.jpg",
+      "ubin_foto_webp": "induk/foto/pa.webp",
+      "urutan": 4
+    },
+    {
+      "kunci_font": "b",
+      "status": "terverifikasi",
+      "transliterasi": "ba",
+      "ubin_font": "induk/font/font-ba.png",
+      "ubin_font_webp": "induk/font/font-ba.webp",
+      "ubin_foto": "induk/foto/ba.jpg",
+      "ubin_foto_webp": "induk/foto/ba.webp",
+      "urutan": 5
+    },
+    {
+      "kunci_font": "m",
+      "status": "terverifikasi",
+      "transliterasi": "ma",
+      "ubin_font": "induk/font/font-ma.png",
+      "ubin_font_webp": "induk/font/font-ma.webp",
+      "ubin_foto": "induk/foto/ma.jpg",
+      "ubin_foto_webp": "induk/foto/ma.webp",
+      "urutan": 6
+    },
+    {
+      "kunci_font": "t",
+      "status": "terverifikasi",
+      "transliterasi": "ta",
+      "ubin_font": "induk/font/font-ta.png",
+      "ubin_font_webp": "induk/font/font-ta.webp",
+      "ubin_foto": "induk/foto/ta.jpg",
+      "ubin_foto_webp": "induk/foto/ta.webp",
+      "urutan": 7
+    },
+    {
+      "kunci_font": "d",
+      "status": "terverifikasi",
+      "transliterasi": "da",
+      "ubin_font": "induk/font/font-da.png",
+      "ubin_font_webp": "induk/font/font-da.webp",
+      "ubin_foto": "induk/foto/da.jpg",
+      "ubin_foto_webp": "induk/foto/da.webp",
+      "urutan": 8
+    },
+    {
+      "kunci_font": "n",
+      "status": "terverifikasi",
+      "transliterasi": "na",
+      "ubin_font": "induk/font/font-na.png",
+      "ubin_font_webp": "induk/font/font-na.webp",
+      "ubin_foto": "induk/foto/na.jpg",
+      "ubin_foto_webp": "induk/foto/na.webp",
+      "urutan": 9
+    },
+    {
+      "kunci_font": "c",
+      "status": "terverifikasi",
+      "transliterasi": "ca",
+      "ubin_font": "induk/font/font-ca.png",
+      "ubin_font_webp": "induk/font/font-ca.webp",
+      "ubin_foto": "induk/foto/ca.jpg",
+      "ubin_foto_webp": "induk/foto/ca.webp",
+      "urutan": 10
+    },
+    {
+      "kunci_font": "j",
+      "status": "terverifikasi",
+      "transliterasi": "ja",
+      "ubin_font": "induk/font/font-ja.png",
+      "ubin_font_webp": "induk/font/font-ja.webp",
+      "ubin_foto": "induk/foto/ja.jpg",
+      "ubin_foto_webp": "induk/foto/ja.webp",
+      "urutan": 11
+    },
+    {
+      "kunci_font": "Y",
+      "status": "terverifikasi",
+      "transliterasi": "nya",
+      "ubin_font": "induk/font/font-nya.png",
+      "ubin_font_webp": "induk/font/font-nya.webp",
+      "ubin_foto": "induk/foto/nya.jpg",
+      "ubin_foto_webp": "induk/foto/nya.webp",
+      "urutan": 12
+    },
+    {
+      "kunci_font": "y",
+      "status": "terverifikasi",
+      "transliterasi": "ya",
+      "ubin_font": "induk/font/font-ya.png",
+      "ubin_font_webp": "induk/font/font-ya.webp",
+      "ubin_foto": "induk/foto/ya.jpg",
+      "ubin_foto_webp": "induk/foto/ya.webp",
+      "urutan": 13
+    },
+    {
+      "kunci_font": "a",
+      "status": "terverifikasi",
+      "transliterasi": "a",
+      "ubin_font": "induk/font/font-a.png",
+      "ubin_font_webp": "induk/font/font-a.webp",
+      "ubin_foto": "induk/foto/a.jpg",
+      "ubin_foto_webp": "induk/foto/a.webp",
+      "urutan": 14
+    },
+    {
+      "kunci_font": "l",
+      "status": "terverifikasi",
+      "transliterasi": "la",
+      "ubin_font": "induk/font/font-la.png",
+      "ubin_font_webp": "induk/font/font-la.webp",
+      "ubin_foto": "induk/foto/la.jpg",
+      "ubin_foto_webp": "induk/foto/la.webp",
+      "urutan": 15
+    },
+    {
+      "kunci_font": "r",
+      "status": "terverifikasi",
+      "transliterasi": "ra",
+      "ubin_font": "induk/font/font-ra.png",
+      "ubin_font_webp": "induk/font/font-ra.webp",
+      "ubin_foto": "induk/foto/ra.jpg",
+      "ubin_foto_webp": "induk/foto/ra.webp",
+      "urutan": 16
+    },
+    {
+      "kunci_font": "s",
+      "status": "terverifikasi",
+      "transliterasi": "sa",
+      "ubin_font": "induk/font/font-sa.png",
+      "ubin_font_webp": "induk/font/font-sa.webp",
+      "ubin_foto": "induk/foto/sa.jpg",
+      "ubin_foto_webp": "induk/foto/sa.webp",
+      "urutan": 17
+    },
+    {
+      "kunci_font": "w",
+      "status": "terverifikasi",
+      "transliterasi": "wa",
+      "ubin_font": "induk/font/font-wa.png",
+      "ubin_font_webp": "induk/font/font-wa.webp",
+      "ubin_foto": "induk/foto/wa.jpg",
+      "ubin_foto_webp": "induk/foto/wa.webp",
+      "urutan": 18
+    },
+    {
+      "kunci_font": "h",
+      "status": "terverifikasi",
+      "transliterasi": "ha",
+      "ubin_font": "induk/font/font-ha.png",
+      "ubin_font_webp": "induk/font/font-ha.webp",
+      "ubin_foto": "induk/foto/ha.jpg",
+      "ubin_foto_webp": "induk/foto/ha.webp",
+      "urutan": 19
+    },
+    {
+      "kunci_font": "H",
+      "status": "terverifikasi",
+      "transliterasi": "gha",
+      "ubin_font": "induk/font/font-gha.png",
+      "ubin_font_webp": "induk/font/font-gha.webp",
+      "ubin_foto": "induk/foto/gha.jpg",
+      "ubin_foto_webp": "induk/foto/gha.webp",
+      "urutan": 20
+    }
+  ],
+  "keterangan_ubin": {
+    "ubin_anak_huruf": "Render font yang sama; setiap anak huruf ditampilkan pada contoh huruf dasar ka, mengikuti nama dan fungsi dari pemetaan penulis font (js/aksaraLampung.js di repo sumber). Posisi tanda konsisten dengan bagan tanda usulan Unicode L2/22-044 (U+15B14–U+15B1F).",
+    "ubin_font": "Render font Aksara Lampung Unila v2 pada medali gading bercincin emas ganda, 520×520 px, sudut transparan (PNG + WebP). Inilah set final yang disetujui pemilik 27 November 2026 dan tampil sebagai glif utama di LokaLampung v1. Lembar kontak semua huruf: induk/font/lembar-kontak-final.png.",
+    "ubin_foto": "Potongan per huruf dari foto tabel standar Induk Aksara Lampung (CC BY-SA 4.0), mengikuti kisi 5 kolom × 4 baris tabel. Tradisi bentuk cetak/geometris; disimpan sebagai dokumentasi dan cadangan."
+  },
+  "nama": "Data & Aset Aksara Lampung — LokaLampung",
+  "ringkasan": "20 huruf induk (Ka-Ga-Nga) dan 12 anak huruf Aksara Lampung, beserta ubin gambar jadi (render font + potongan foto tabel), berkas font sumber, dan foto bagan berlisensi. Seluruh huruf berstatus terverifikasi di basis data LokaLampung.",
+  "sumber_font": {
+    "berkas": "font/aksara-Lampung-Unila-v2.ttf",
+    "lisensi": "GNU GPL-3.0",
+    "nama": "Aksara Lampung Unila v2",
+    "penulis": "Meizano Ardhi Muhammad Djausal (Universitas Lampung)",
+    "repositori": "https://github.com/meizano/lampung",
+    "tradisi_bentuk": "Kursif manuskrip — tradisi yang sama dengan bentuk perwakilan pada usulan Unicode L2/22-044"
+  },
+  "sumber_foto_bagan": [
+    {
+      "berkas": "foto-bagan/aksara-lampung-1.jpg",
+      "judul": "Induk Aksara Lampung (tabel standar 20 induk huruf)",
+      "lisensi": "CC BY-SA 4.0",
+      "pembuat": "Dr. Eng. Admi Syarif",
+      "sumber": "https://commons.wikimedia.org/wiki/File:Induk_Aksara_Lampung.jpg"
+    },
+    {
+      "berkas": "foto-bagan/aksara-lampung-2.jpg",
+      "judul": "Papan ketik dengan tata letak Aksara Lampung",
+      "lisensi": "CC BY-SA 3.0",
+      "pembuat": "Adi yuza",
+      "sumber": "https://commons.wikimedia.org/wiki/File:Keyboard_Lampung_Script.jpg"
+    }
+  ],
+  "versi_paket": "1.0 (10 Desember 2026)"
+}

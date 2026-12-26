@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F7F4EC"/>
+  <rect x="44" y="44" width="712" height="512" rx="20" fill="#EDE3CC" stroke="#D4AF37" stroke-width="3"/>
+  <!-- Naskah Lipat Kulit Kayu Kaghas -->
+  <polygon points="150,175 275,150 275,435 150,460" fill="#D5BC8A" stroke="#5A161D" stroke-width="3"/>
+  <polygon points="275,150 400,180 400,465 275,435" fill="#C4A66F" stroke="#5A161D" stroke-width="3"/>
+  <polygon points="400,180 525,150 525,435 400,465" fill="#D5BC8A" stroke="#5A161D" stroke-width="3"/>
+  <polygon points="525,150 650,175 650,460 525,435" fill="#C4A66F" stroke="#5A161D" stroke-width="3"/>
+  <!-- Goresan Tinta Hitam -->
+  <path d="M180 235 L245 225 M180 280 L245 270 M180 325 L245 315" stroke="#2B0C10" stroke-width="5" stroke-linecap="round"/>
+  <path d="M305 225 L370 240 M305 270 L370 285 M305 315 L370 330" stroke="#2B0C10" stroke-width="5" stroke-linecap="round"/>
+  <path d="M430 240 L495 225 M430 285 L495 270 M430 330 L495 315" stroke="#2B0C10" stroke-width="5" stroke-linecap="round"/>
+  <path d="M555 225 L620 235 M555 270 L620 280 M555 315 L620 325" stroke="#2B0C10" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#1F5F7A"/>
+  <rect x="0" y="350" width="800" height="250" fill="#16465B"/>
+  <path d="M40 420 Q160 400 280 420 T520 420 T760 420" stroke="#E8CF7A" stroke-opacity="0.35" stroke-width="3"/>
+  <!-- Perahu Bidar Panjang Sungai Mesuji -->
+  <path d="M85 335 C150 385 650 385 715 335 L685 305 L115 305 Z" fill="#8E2A2F" stroke="#D4AF37" stroke-width="4"/>
+  <path d="M75 330 Q95 275 130 305" stroke="#D4AF37" stroke-width="6" stroke-linecap="round"/>
+  <path d="M725 330 Q705 275 670 305" stroke="#D4AF37" stroke-width="6" stroke-linecap="round"/>
+  <!-- Dayung -->
+  <g stroke="#F7F4EC" stroke-width="4" stroke-linecap="round">
+    <line x1="210" y1="275" x2="175" y2="395"/>
+    <line x1="305" y1="275" x2="270" y2="395"/>
+    <line x1="400" y1="275" x2="365" y2="395"/>
+    <line x1="495" y1="275" x2="460" y2="395"/>
+    <line x1="590" y1="275" x2="555" y2="395"/>
+  </g>
+</svg>

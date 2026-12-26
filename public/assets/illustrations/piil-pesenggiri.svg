@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F7F4EC"/>
+  <rect x="48" y="48" width="704" height="504" rx="24" fill="#2B0C10" stroke="#D4AF37" stroke-width="4"/>
+  <!-- Payung Agung Adat Lampung (Putih, Kuning, Merah) -->
+  <line x1="400" y1="130" x2="400" y2="495" stroke="#E8CF7A" stroke-width="10" stroke-linecap="round"/>
+  <path d="M220 265 Q400 135 580 265 Z" fill="#D4AF37" stroke="#E8CF7A" stroke-width="3"/>
+  <path d="M260 235 Q400 148 540 235 Z" fill="#8E2A2F"/>
+  <path d="M310 205 Q400 156 490 205 Z" fill="#F7F4EC"/>
+  <!-- 5 Medali Nilai Piil Pesenggiri -->
+  <circle cx="230" cy="390" r="28" fill="#5A161D" stroke="#D4AF37" stroke-width="3"/>
+  <circle cx="315" cy="390" r="28" fill="#5A161D" stroke="#D4AF37" stroke-width="3"/>
+  <circle cx="400" cy="390" r="34" fill="#D4AF37" stroke="#F7F4EC" stroke-width="3"/>
+  <circle cx="485" cy="390" r="28" fill="#5A161D" stroke="#D4AF37" stroke-width="3"/>
+  <circle cx="570" cy="390" r="28" fill="#5A161D" stroke="#D4AF37" stroke-width="3"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#2B0C10"/>
+  <circle cx="400" cy="300" r="215" fill="#5A161D" opacity="0.45"/>
+  <!-- Cobek batu sambal lampung & guci tempoyak -->
+  <ellipse cx="330" cy="365" rx="170" ry="58" fill="#4B4E4A" stroke="#202521" stroke-width="4"/>
+  <ellipse cx="330" cy="348" rx="145" ry="42" fill="#636661"/>
+  <ellipse cx="330" cy="352" rx="108" ry="28" fill="#B84A39"/>
+  <ellipse cx="305" cy="348" rx="22" ry="12" fill="#E8CF7A"/>
+  <!-- Guci tempoyak -->
+  <path d="M485 235 C455 280 455 375 495 400 L585 400 C625 375 625 280 595 235 Z" fill="#8E4E1E" stroke="#E8CF7A" stroke-width="3"/>
+  <ellipse cx="540" cy="235" rx="56" ry="16" fill="#EDE3CC" stroke="#5A161D" stroke-width="3"/>
+</svg>

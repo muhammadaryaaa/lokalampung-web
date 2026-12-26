@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#2B0C10"/>
+  <circle cx="400" cy="240" r="190" fill="#8E2A2F" opacity="0.35"/>
+  <circle cx="400" cy="240" r="115" fill="#D4AF37" opacity="0.22"/>
+  <!-- Selat Sunda & Gunung Krakatau -->
+  <path d="M90 420 L255 245 L335 310 L405 170 L495 305 L565 235 L710 420 Z" fill="#1F080B" stroke="#D4AF37" stroke-width="3"/>
+  <path d="M375 185 Q400 115 445 85 Q430 140 425 185" fill="#E8CF7A" opacity="0.5"/>
+  <!-- Gelombang Selat Sunda -->
+  <path d="M0 420 Q130 395 260 420 T520 420 T800 420 L800 600 L0 600 Z" fill="#3D1218"/>
+  <path d="M0 465 Q140 440 280 465 T560 465 T800 465" stroke="#D4AF37" stroke-width="3" opacity="0.6"/>
+  <path d="M0 510 Q160 485 320 510 T640 510 T800 510" stroke="#E8CF7A" stroke-width="2" opacity="0.45"/>
+</svg>

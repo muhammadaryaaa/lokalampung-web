@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#2B0C10"/>
+  <circle cx="400" cy="290" r="240" fill="#5A161D" opacity="0.45"/>
+  <!-- Tiang Gong Besar Talo Balak -->
+  <path d="M135 470 L135 135 L665 135 L665 470" stroke="#D4AF37" stroke-width="14" stroke-linecap="round"/>
+  <path d="M115 135 L400 85 L685 135" stroke="#E8CF7A" stroke-width="6" fill="#3A1116"/>
+  <!-- Gong gantung -->
+  <circle cx="240" cy="275" r="78" fill="#D4AF37" stroke="#2B0C10" stroke-width="4"/>
+  <circle cx="240" cy="275" r="24" fill="#8E2A2F" stroke="#E8CF7A" stroke-width="3"/>
+  <!-- Kulintang / Talo Lunak -->
+  <rect x="355" y="345" width="275" height="68" rx="6" fill="#8E2A2F" stroke="#D4AF37" stroke-width="3"/>
+  <circle cx="395" cy="340" r="22" fill="#E8CF7A" stroke="#2B0C10" stroke-width="2"/>
+  <circle cx="450" cy="340" r="22" fill="#D4AF37" stroke="#2B0C10" stroke-width="2"/>
+  <circle cx="505" cy="340" r="22" fill="#E8CF7A" stroke="#2B0C10" stroke-width="2"/>
+  <circle cx="560" cy="340" r="22" fill="#D4AF37" stroke="#2B0C10" stroke-width="2"/>
+  <circle cx="605" cy="340" r="18" fill="#E8CF7A" stroke="#2B0C10" stroke-width="2"/>
+</svg>
