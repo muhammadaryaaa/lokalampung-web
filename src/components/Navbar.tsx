@@ -16,6 +16,7 @@ const PRIMARY_LINKS = [
   { href: "/peta", label: "Peta" },
   { href: "/belajar", label: "Belajar & Games", matches: ["/belajar", "/bermain"] },
   { href: "/galeri", label: "Galeri" },
+  { href: "/jelajah-3d", label: "Jelajahi 3D" },
 ];
 
 const MORE_LINKS = [
@@ -307,6 +308,7 @@ export function Navbar() {
                   { href: "/belajar", label: "Belajar Aksara" },
                   { href: "/bermain", label: "Arena Bermain" },
                   { href: "/galeri", label: "Galeri" },
+  { href: "/jelajah-3d", label: "Jelajahi 3D" },
                   { href: "/tentang", label: "Tentang & Lisensi" },
                   { href: "/kontribusi", label: "Kontribusi" },
                   { href: "/cari", label: "Pencarian" },
