@@ -283,20 +283,36 @@ export default function World3D({ pois }: { pois: Poi[] }) {
 
   if (state === "intro" || state === "gagal")
     return (
-      <div className="pt-[68px] min-h-screen bg-[#2B0C10] text-[#F7F4EC]">
-        <div className="max-w-3xl mx-auto px-5 py-14">
-          <h1 className="font-serif text-4xl sm:text-5xl">LokaLampung 3D Heritage World</h1>
-          <p className="mt-4 leading-relaxed text-[#F7F4EC]/90">
-            Jelajahi alun-alun Sang Bumi Ruwa Jurai bersama 10 tokoh warga berwajah dan berbusana adat Lampung, 5 koleksi museum 3D, 2 rumah adat, 6 tugu sejarah, dan 15 gerbang kabupaten/kota untuk melengkapi misi Benang Emas.
+      <div className="pt-[68px] min-h-screen bg-[#2B0C10] text-[#F7F4EC] relative overflow-hidden">
+        <div
+          className="absolute inset-0 pointer-events-none opacity-65"
+          style={{
+            backgroundImage: "var(--tx-lattice)",
+            backgroundSize: "56px 56px",
+            WebkitMaskImage: "linear-gradient(180deg, #000 0%, transparent 72%)",
+            maskImage: "linear-gradient(180deg, #000 0%, transparent 72%)",
+          }}
+          aria-hidden="true"
+        />
+        <div className="max-w-4xl mx-auto px-5 py-12 sm:py-16 relative z-10">
+          <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#E8CF7A]">
+            <span className="w-6 h-px bg-[#D4AF37]" />
+            Jelajah Interaktif 3D
+          </p>
+          <h1 className="font-serif text-4xl sm:text-6xl leading-[1.06] mt-3">
+            LokaLampung 3D Heritage World
+          </h1>
+          <p className="mt-4 text-base sm:text-lg leading-relaxed text-[#F7F4EC]/85 max-w-2xl">
+            Berjalan di alun-alun Sang Bumi Ruwa Jurai bersama 10 tokoh warga berbusana adat Lampung, 5 koleksi museum 3D, 2 rumah adat, 6 tugu sejarah, dan 15 gerbang kabupaten/kota.
           </p>
           {state === "intro" ? (
             <>
-              <div className="mt-6 flex flex-wrap gap-2">
-                <button className={`${BTN} bg-[#5A161D] px-5 py-2.5`} onClick={() => setState("loading")}>
+              <div className="mt-7 flex flex-wrap gap-3">
+                <button className={`${BTN} bg-[#5A161D] px-6 py-3 text-sm`} onClick={() => setState("loading")}>
                   Mulai Jelajah
                 </button>
                 <button
-                  className={`${BTN} px-5 py-2.5`}
+                  className={`${BTN} px-6 py-3 text-sm`}
                   onClick={() => {
                     journey.current = true;
                     setState("loading");
@@ -305,8 +321,26 @@ export default function World3D({ pois }: { pois: Poi[] }) {
                   Historical Journey
                 </button>
               </div>
-              <p className="mt-4 text-sm text-[#F7F4EC]/75">
-                WASD/panah bergerak · Shift lari · Spasi lompat · E atau ketuk balon untuk bercakap · Esc peta · Seret untuk memutar kamera. Di ponsel gunakan joystick.
+              <dl className="mt-10 pt-6 border-t border-[#D4AF37]/30 grid grid-cols-2 sm:grid-cols-4 gap-5 text-sm">
+                <div>
+                  <dt className="text-xs text-[#F7F4EC]/65">Misi Benang Emas</dt>
+                  <dd className="font-serif text-2xl text-[#E8CF7A] mt-0.5">15 Gerbang</dd>
+                </div>
+                <div>
+                  <dt className="text-xs text-[#F7F4EC]/65">Dialog Bercabang</dt>
+                  <dd className="font-serif text-2xl text-[#F7F4EC] mt-0.5">10 Tokoh</dd>
+                </div>
+                <div>
+                  <dt className="text-xs text-[#F7F4EC]/65">Museum Terbuka</dt>
+                  <dd className="font-serif text-2xl text-[#E8CF7A] mt-0.5">5 Artefak 3D</dd>
+                </div>
+                <div>
+                  <dt className="text-xs text-[#F7F4EC]/65">Jalur Sejarah</dt>
+                  <dd className="font-serif text-2xl text-[#F7F4EC] mt-0.5">6 Bab &amp; Kuis</dd>
+                </div>
+              </dl>
+              <p className="mt-6 text-xs sm:text-sm text-[#F7F4EC]/75">
+                Kontrol: WASD/panah bergerak · Shift lari · Spasi lompat · E atau ketuk balon untuk bercakap · Esc peta · Seret untuk memutar kamera. Di ponsel gunakan joystick.
               </p>
             </>
           ) : (
@@ -326,6 +360,7 @@ export default function World3D({ pois }: { pois: Poi[] }) {
             </>
           )}
         </div>
+        <div className="tx-band-gold absolute bottom-0 inset-x-0" aria-hidden="true" />
       </div>
     );
 

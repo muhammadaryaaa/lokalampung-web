@@ -195,7 +195,7 @@ textarea:focus-visible {
 .reveal-scale,
 .reveal-mask {
   transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
-  transition-duration: 700ms;
+  transition-duration: 380ms;
   will-change: opacity, transform, clip-path;
 }
 
@@ -231,7 +231,7 @@ textarea:focus-visible {
   opacity: 0.01;
   clip-path: inset(8% 0 8% 0 round 12px);
   transition-property: opacity, clip-path;
-  transition-duration: 850ms;
+  transition-duration: 450ms;
 }
 .reveal-mask[data-visible="true"] {
   opacity: 1;

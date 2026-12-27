@@ -176,22 +176,22 @@ export function SejarahClient() {
                 alt={current.imageAlt}
                 className="absolute inset-0 w-full h-full object-cover opacity-80 transition-opacity duration-500"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-tapisDeep via-tapisDeep/65 to-tapisDeep/15" />
+              <div className="absolute inset-0 bg-gradient-to-t from-tapisDeep via-tapisDeep/65 to-tapisDeep/55" />
 
               <div className="relative z-10 flex items-center justify-between gap-2">
-                <span className="px-3 py-1 rounded-full bg-tapisGold/20 text-tapisGoldSoft text-xs font-bold">
+                <span className="px-3 py-1 rounded-full bg-tapisDeep/85 border border-tapisGold/40 text-tapisGoldSoft text-xs font-bold">
                   Periode 0{activeIdx + 1} / 0{SEJARAH_CHAPTERS.length}
                 </span>
                 <div className="flex items-center gap-1.5">
                   {current.imageType === "ilustrasi-ai" && (
-                    <span className="px-2.5 py-0.5 rounded-full bg-black/40 text-white/80 text-[10px]">
+                    <span className="px-2.5 py-0.5 rounded-full bg-tapisDeep/80 text-white/90 text-[10px]">
                       Ilustrasi Pendukung
                     </span>
                   )}
                   <button
                     type="button"
                     onClick={() => openWithQuestion(`Jelaskan ringkas sejarah Lampung pada periode "${current.title}" (${current.range})`)}
-                    className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/15 hover:bg-white/25 text-tapisGoldSoft text-[11px] font-bold transition-colors"
+                    className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tapisDeep/85 hover:bg-tapisMaroon border border-tapisGold/45 text-tapisGoldSoft text-[11px] font-bold transition-colors"
                   >
                     <TanyaLokaLogo className="w-3.5 h-3.5" />
                     <span>Tanya Bab Ini</span>

@@ -236,27 +236,18 @@ export function Navbar() {
               </div>
             </nav>
 
-            {/* Utility + Dedicated Tanya Loka Button */}
+            {/* Utility */}
             <div className="flex items-center gap-2">
               <button
                 type="button"
-                onClick={() => openTanyaLoka(true)}
-                className="hidden sm:inline-flex items-center gap-2 pl-2.5 pr-3.5 py-1.5 rounded-full bg-tapisGold text-tapisDeep text-xs font-extrabold hover:bg-tapisGoldSoft transition-all shadow-sm min-h-[38px]"
-                aria-label="Buka Tanya Loka AI Budaya Lampung"
-              >
-                <TanyaLokaLogo tone="maroon-on-light" className="w-5 h-5" />
-                <span>Tanya Loka</span>
-              </button>
-
-              <button
-                type="button"
                 onClick={() => setSearchOpen(true)}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-white/25 text-white text-xs font-semibold hover:bg-white/10 hover:border-tapisGold transition-colors min-h-[38px]"
+                className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-white/25 text-white text-xs font-semibold hover:bg-white/10 hover:border-tapisGold transition-colors min-h-[38px]"
                 aria-label="Cari budaya"
               >
-                <Search className="w-3.5 h-3.5" />
-                <kbd className="hidden xl:inline px-1.5 py-0.5 text-[10px] bg-white/15 rounded">
-                  ⌘K
+                <Search className="w-3.5 h-3.5 shrink-0" />
+                <span className="hidden sm:inline">Cari</span>
+                <kbd className="hidden xl:inline-block px-1.5 py-0.5 text-[10px] leading-none bg-white/15 rounded font-sans">
+                  Ctrl K
                 </kbd>
               </button>
 
@@ -281,11 +272,11 @@ export function Navbar() {
             </div>
           </div>
 
-          {/* Mobile Drawer (Thumb-friendly) */}
+          {/* Mobile Drawer (Thumb-friendly, solid backdrop) */}
           {mobileOpen && (
             <nav
               aria-label="Navigasi seluler"
-              className="lg:hidden pb-4 pt-3 border-t border-white/15 space-y-2 animate-drawer-in"
+              className="lg:hidden pb-5 pt-3 border-t border-white/15 space-y-3 max-h-[calc(100svh-72px)] overflow-y-auto bg-tapisDeep animate-drawer-in"
             >
               <button
                 type="button"
@@ -295,10 +286,13 @@ export function Navbar() {
                 }}
                 className="w-full px-4 py-3 rounded-xl bg-tapisGold text-tapisDeep text-sm font-extrabold flex items-center justify-center gap-2.5 min-h-[46px]"
               >
-                <TanyaLokaLogo tone="maroon-on-light" className="w-6 h-6" />
+                <TanyaLokaLogo tone="maroon-on-light" className="w-5 h-5" />
                 <span>Buka Tanya Loka AI</span>
               </button>
 
+              <p className="text-[11px] font-bold uppercase tracking-wider text-tapisGoldSoft/80 px-1 pt-1">
+                Menu Utama
+              </p>
               <div className="grid grid-cols-2 gap-2">
                 {[
                   { href: "/", label: "Beranda" },
@@ -308,13 +302,7 @@ export function Navbar() {
                   { href: "/belajar", label: "Belajar Aksara" },
                   { href: "/bermain", label: "Arena Bermain" },
                   { href: "/galeri", label: "Galeri" },
-  { href: "/jelajah-3d", label: "Jelajahi 3D" },
-                  { href: "/tentang", label: "Tentang & Lisensi" },
-                  { href: "/kontribusi", label: "Kontribusi" },
-                  { href: "/cari", label: "Pencarian" },
-                  { href: "/jelajah", label: "Kalender & Rute Jelajah" },
-                  { href: "/materi", label: "Materi Ajar" },
-                  { href: "/kontribusi/masyarakat", label: "Kontribusi Masyarakat" },
+                  { href: "/jelajah-3d", label: "Jelajahi 3D" },
                 ].map((item) => {
                   const active =
                     item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
@@ -326,6 +314,35 @@ export function Navbar() {
                         active
                           ? "bg-white text-tapisDeep"
                           : "bg-white/10 text-white hover:bg-white/20"
+                      }`}
+                    >
+                      {item.label}
+                    </Link>
+                  );
+                })}
+              </div>
+
+              <p className="text-[11px] font-bold uppercase tracking-wider text-white/60 px-1 pt-1">
+                Jelajah &amp; Informasi
+              </p>
+              <div className="grid grid-cols-2 gap-2">
+                {[
+                  { href: "/tentang", label: "Tentang & Lisensi" },
+                  { href: "/kontribusi", label: "Kontribusi" },
+                  { href: "/cari", label: "Pencarian" },
+                  { href: "/jelajah", label: "Rute Jelajah" },
+                  { href: "/materi", label: "Materi Ajar" },
+                  { href: "/kontribusi/masyarakat", label: "Kiriman Warga" },
+                ].map((item) => {
+                  const active = pathname.startsWith(item.href);
+                  return (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      className={`px-3.5 py-2.5 rounded-xl text-xs font-semibold min-h-[42px] flex items-center ${
+                        active
+                          ? "bg-white text-tapisDeep"
+                          : "bg-white/5 border border-white/10 text-white/90 hover:bg-white/15"
                       }`}
                     >
                       {item.label}

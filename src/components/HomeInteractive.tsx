@@ -45,7 +45,7 @@ export function TanyaLokaHomeSection() {
   };
 
   return (
-    <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+    <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
       <div className="rounded-2xl tapis-surface text-white border border-tapisGold/35 shadow-2xl overflow-hidden relative">
         <div
           aria-hidden="true"
@@ -73,7 +73,7 @@ export function TanyaLokaHomeSection() {
                 type="text"
                 value={quickInput}
                 onChange={(e) => setQuickInput(e.target.value)}
-                placeholder="Tanyakan apa saja tentang budaya Lampung..."
+                placeholder="Tanya tentang budaya Lampung..."
                 className="flex-1 px-4 py-3 rounded-xl bg-white/10 border border-white/25 text-white placeholder:text-white/65 text-sm min-h-[46px] focus:bg-white/15"
               />
               <button type="submit" className="btn-gold shrink-0">
@@ -284,7 +284,7 @@ export function HomeDualInteractiveWidget() {
           </Link>
         </div>
 
-        <div className="grid grid-cols-5 gap-2.5 my-5">
+        <div className="grid grid-cols-3 sm:grid-cols-5 gap-2.5 my-5">
           {AKSARA_20.slice(0, 5).map((ch) => {
             const selected = activeChar.id === ch.id;
             return (
